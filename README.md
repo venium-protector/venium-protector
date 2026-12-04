@@ -25,16 +25,16 @@
 ### Decompiler Preview (Before → After Obsidian)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/venium-protector/venium-protector.github.io/main/assets/previews/ida-f5-before.png" alt="Decompiler Before" width="720" />
+  <img src="https://raw.githubusercontent.com/venium-protector/venium-protector.github.io/main/assets/previews/decompiler-before.png" alt="Decompiler Before" width="720" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/venium-protector/venium-protector.github.io/main/assets/previews/ida-f5-after.png" alt="Decompiler After" width="720" />
+  <img src="https://raw.githubusercontent.com/venium-protector/venium-protector.github.io/main/assets/previews/decompiler-after.png" alt="Decompiler After" width="720" />
 </p>
 
 ### Randomized PE Sections & Strict `0 RWX`
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/venium-protector/venium-protector.github.io/main/assets/previews/ida-segments-after.png" alt="Venium Segments" width="820" />
+  <img src="https://raw.githubusercontent.com/venium-protector/venium-protector.github.io/main/assets/previews/segments-after.png" alt="Venium Segments" width="820" />
 </p>
 
 ---
