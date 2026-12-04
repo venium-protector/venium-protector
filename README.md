@@ -12,19 +12,34 @@
 
 ---
 
-### Overview
-
-**Venium** is a native Windows PE (x86 / x64) binary protection suite engineered to protect commercial applications, security tooling, and sensitive native logic against static reverse engineering, runtime tampering, and automated unpacking.
-
 ### Protection Tiers
 
 | Mode | Description | Ideal For |
 | :--- | :--- | :--- |
-| **Morph** | Instruction-level mutation, opaque predicates, and control-flow obfuscation with near-native speed. | Performance-critical routines & hot paths |
+| **Morph** | Instruction-level mutation, dead-register noise, and control-flow obfuscation at near-native speed. | Performance-critical routines & hot paths |
 | **V-Core** | Custom virtualized instruction set architecture (ISA) with randomized handlers and encrypted bytecode. | License logic, protocol parsers, key validation |
 | **Obsidian** | Full multi-layer shielding combining **Morph + V-Core + CodeVault** and runtime integrity verification. | Crown-jewel algorithms & security boundaries |
 
+---
+
+### IDA 9.3 Pro · Hex-Rays `F5` Preview (Before → After Obsidian)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Venium2026/Venium2026.github.io/main/assets/previews/ida-f5-before.png" alt="Hex-Rays Before" width="720" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Venium2026/Venium2026.github.io/main/assets/previews/ida-f5-after.png" alt="Hex-Rays After" width="720" />
+</p>
+
+### Randomized PE Sections & Strict `0 RWX`
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Venium2026/Venium2026.github.io/main/assets/previews/ida-segments-after.png" alt="Venium Segments" width="820" />
+</p>
+
+---
+
 ### Repositories
 
-- **[venium2026.github.io](https://github.com/Venium2026/Venium2026.github.io)** — Official landing site, documentation, `.configvnm` specification, and release metadata
-- **[venium-sdk](https://github.com/Venium2026/venium-sdk)** — Official zero-dependency C/C++ and Rust SDK headers & crate (`static-sdk` / `dynamic-sdk`)
+- **[Venium2026.github.io](https://github.com/Venium2026/Venium2026.github.io)** — Official website, full IDA 9.3 Pro Before/After previews, `.configvnm` docs, and `version.json`
+- **[venium-sdk](https://github.com/Venium2026/venium-sdk)** — Official zero-dependency C/C++ and Rust SDK headers & crate
