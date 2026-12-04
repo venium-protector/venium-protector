@@ -22,13 +22,13 @@
 
 ---
 
-### IDA 9.3 Pro · Hex-Rays `F5` Preview (Before → After Obsidian)
+### Decompiler Preview (Before → After Obsidian)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/venium-protector/venium-protector.github.io/main/assets/previews/ida-f5-before.png" alt="Hex-Rays Before" width="720" />
+  <img src="https://raw.githubusercontent.com/venium-protector/venium-protector.github.io/main/assets/previews/ida-f5-before.png" alt="Decompiler Before" width="720" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/venium-protector/venium-protector.github.io/main/assets/previews/ida-f5-after.png" alt="Hex-Rays After" width="720" />
+  <img src="https://raw.githubusercontent.com/venium-protector/venium-protector.github.io/main/assets/previews/ida-f5-after.png" alt="Decompiler After" width="720" />
 </p>
 
 ### Randomized PE Sections & Strict `0 RWX`
@@ -41,5 +41,5 @@
 
 ### Repositories
 
-- **[venium-protector.github.io](https://github.com/venium-protector/venium-protector.github.io)** — Official website, full IDA 9.3 Pro Before/After previews, `.configvnm` docs, and `version.json`
+- **[venium-protector.github.io](https://github.com/venium-protector/venium-protector.github.io)** — Official website, full Before/After previews, `.configvnm` docs, and `version.json`
 - **[venium-sdk](https://github.com/venium-protector/venium-sdk)** — Official zero-dependency C/C++ and Rust SDK headers & crate
